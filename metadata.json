@@ -1,0 +1,8 @@
+
+{
+  "name": "SoloCloud Hosting",
+  "description": "A high-performance cloud hosting provider for Minecraft, VPS, and Windows RDP, built for scale and reliability.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
